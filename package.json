@@ -1,0 +1,27 @@
+{
+  "name": "deepresearch",
+  "version": "0.1.0",
+  "description": "CLI-based Deep Research system powered by the OpenAI Agents SDK.",
+  "type": "module",
+  "bin": {
+    "deepresearch": "./dist/main.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "tsx src/main.ts",
+    "dev": "tsx --watch src/main.ts",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.2.0",
+    "dotenv": "^16.4.5",
+    "commander": "^11.1.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "rimraf": "^5.0.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.2"
+  }
+}
